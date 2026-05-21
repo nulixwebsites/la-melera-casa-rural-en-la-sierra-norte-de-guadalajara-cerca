@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>La Melera — Casa Rural en la Sierra Norte de Guadalajara</title>
+<meta name="description" content="Dos casas rurales con encanto en Gascueña de Bornova, junto a los Pueblos Negros y el Hayedo de Tejera Negra. 4.9 estrellas en Google con 188 reseñas." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf6ee;
+  --paper: #ffffff;
+  --ink: #1a2620;
+  --ink-soft: #364438;
+  --muted: #707972;
+  --line: #e5e1d6;
+  --brand: #3a5040;
+  --brand-soft: #e8efe5;
+  --gold: #b3873e;
+  --terracotta: #b45b3a;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--bg); }
+h1,h2,h3,.serif { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+.container-x { max-width: 1180px; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+.btn-primary { background: var(--brand); color:#fff; transition: background .2s ease; }
+.btn-primary:hover { background:#2c3e31; }
+.btn-secondary { background: var(--paper); color: var(--brand); border:1px solid var(--line); transition: all .2s ease; }
+.btn-secondary:hover { border-color: var(--brand); }
+.btn-gold { background: var(--terracotta); color:#fff; transition: background .2s ease; }
+.btn-gold:hover { background:#943e22; }
+.stars { letter-spacing:.1em; color: var(--gold); }
+.badge { display:inline-flex; align-items:center; gap:.4rem; background:#fff; color:var(--ink-soft); padding:.4rem .85rem; border-radius:9999px; font-size:.75rem; font-weight:500; border:1px solid var(--line); }
+.nav-link { color: var(--ink-soft); transition: color .2s ease; }
+.nav-link:hover { color: var(--brand); }
+.house-card { background: var(--paper); border:1px solid var(--line); transition: transform .25s ease, box-shadow .25s ease; }
+.house-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32px -20px rgba(58,80,64,.3); }
+.wa-fab { position: fixed; right:1.25rem; bottom:1.25rem; z-index:50; background:#25D366; color:#fff; border-radius:9999px; padding:.95rem 1.15rem; box-shadow:0 14px 30px -10px rgba(37,211,102,.55); transition: transform .2s ease; }
+.wa-fab:hover { transform: translateY(-3px); }
+.shadow-ink { box-shadow: 0 20px 50px -25px rgba(26,38,32,.45); }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div style="background: var(--ink); color: var(--bg);" class="text-center text-xs sm:text-sm py-2 px-4">
+  <span class="font-medium">Reserva directa</span> · siempre el mejor precio · <a href="#contacto" class="underline underline-offset-2 hover:no-underline ml-1">Consultar disponibilidad →</a>
+</div>
+
+<!-- NAV -->
+<header class="sticky top-0 z-30 backdrop-blur border-b" style="background: rgba(250,246,238,0.95); border-color: var(--line);">
+  <div class="container-x flex items-center justify-between py-4">
+    <a href="#top" class="flex items-center gap-3">
+      <span class="serif text-2xl font-semibold leading-none" style="color: var(--brand);">La Melera</span>
+      <span class="text-[10px] uppercase tracking-[0.3em] hidden sm:inline" style="color: var(--muted);">Sierra Norte · Guadalajara</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm">
+      <a class="nav-link" href="#casas">Las dos casas</a>
+      <a class="nav-link" href="#sierra">La Sierra</a>
+      <a class="nav-link" href="#opiniones">Opiniones</a>
+      <a class="nav-link" href="#tarifas">Tarifas</a>
+      <a class="nav-link" href="#contacto">Reserva</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+34686500789" class="hidden md:inline-flex items-center gap-2 text-sm font-medium" style="color: var(--brand);">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        686 500 789
+      </a>
+      <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20la%20disponibilidad" class="btn-primary text-sm px-5 py-2.5 rounded-full font-medium">Reservar</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="relative overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="assets/gallery-24__porton.jpg" alt="Casa rural La Melera" class="w-full h-full object-cover" />
+    <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(26,38,32,.5) 0%, rgba(26,38,32,.9) 100%);"></div>
+  </div>
+  <div class="relative container-x py-28 md:py-40 text-center" style="color: var(--bg);">
+    <span class="badge mb-6" style="background: rgba(255,255,255,.1); color: #fdf6ec; border-color: rgba(255,255,255,.18);">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.62 5.31 5.86.85-4.24 4.13 1 5.83L10 14.97l-5.24 2.75 1-5.83L1.52 7.76l5.86-.85L10 1.6z"/></svg>
+      4.9 · 188 reseñas en Google
+    </span>
+    <h1 class="serif text-5xl md:text-7xl font-medium leading-[1.05] max-w-4xl mx-auto">
+      Tu casa rural en la <em class="not-italic" style="color: var(--gold);">Sierra Norte</em> de Guadalajara.
+    </h1>
+    <p class="mt-6 text-lg md:text-xl max-w-2xl mx-auto opacity-90 leading-relaxed">
+      Dos casas con encanto en Gascueña de Bornova, a un paso de los Pueblos Negros y el Hayedo de Tejera Negra. Para amigos, parejas y familias.
+    </p>
+    <div class="mt-10 flex flex-wrap justify-center gap-3">
+      <a href="#casas" class="btn-gold px-7 py-3.5 rounded-full font-medium">Ver las dos casas</a>
+      <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20la%20disponibilidad" class="px-7 py-3.5 rounded-full font-medium border" style="background: rgba(255,255,255,.1); color: #fff; border-color: rgba(255,255,255,.25);">Consultar disponibilidad</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="border-y" style="background: var(--paper); border-color: var(--line);">
+  <div class="container-x grid grid-cols-2 md:grid-cols-4 gap-y-6 text-center py-8">
+    <div><div class="serif text-3xl" style="color: var(--brand);">4.9★</div><div class="text-xs uppercase tracking-widest mt-1" style="color: var(--muted);">188 reseñas Google</div></div>
+    <div><div class="serif text-3xl" style="color: var(--brand);">2</div><div class="text-xs uppercase tracking-widest mt-1" style="color: var(--muted);">Casas independientes</div></div>
+    <div><div class="serif text-3xl" style="color: var(--brand);">20</div><div class="text-xs uppercase tracking-widest mt-1" style="color: var(--muted);">Plazas (12 + 8)</div></div>
+    <div><div class="serif text-3xl" style="color: var(--brand);">∞</div><div class="text-xs uppercase tracking-widest mt-1" style="color: var(--muted);">Wi-Fi de calidad</div></div>
+  </div>
+</section>
+
+<!-- LAS DOS CASAS -->
+<section id="casas" class="py-20 md:py-28">
+  <div class="container-x">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">Alojamientos</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">Dos casas, una misma calidad.</h2>
+      <p class="mt-5 leading-relaxed" style="color: var(--ink-soft);">Ambas restauradas con cuidado, manteniendo el espíritu de la arquitectura tradicional en piedra y madera. Reservas independientes o combinadas para grupos grandes.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <article class="house-card rounded-2xl overflow-hidden">
+        <div class="relative h-72">
+          <img src="assets/gallery-01__1EFE279E-F8FC-420B-A2C6-4A85E58C4BF8.jpeg" alt="La Melera de Abajo" class="w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 badge" style="background: rgba(255,255,255,.95);">Grupos y familias</div>
+        </div>
+        <div class="p-7">
+          <h3 class="serif text-2xl">La Melera de Abajo</h3>
+          <p class="text-sm mt-1" style="color: var(--muted);">Rehabilitada en 2010 · La más reciente</p>
+          <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">12</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Plazas</div></div>
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">6</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Dormitorios</div></div>
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">6</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Baños</div></div>
+          </div>
+          <ul class="mt-6 space-y-2 text-sm" style="color: var(--ink-soft);">
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Gran salón comedor con chimenea</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Patio-jardín con barbacoa</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Cocina equipada (lavavajillas, horno...)</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Ideal para reuniones de amigos o familias</li>
+          </ul>
+          <div class="mt-7 flex gap-3">
+            <a href="#contacto" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Ver disponibilidad</a>
+            <a href="#tarifas" class="text-sm underline-offset-4 hover:underline self-center" style="color: var(--brand);">Tarifas →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card rounded-2xl overflow-hidden">
+        <div class="relative h-72">
+          <img src="assets/gallery-02__Habitaci_C3_B3n-Melera-3.jpg" alt="La Melera de Arriba" class="w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 badge" style="background: rgba(255,255,255,.95);">Parejas y familias</div>
+        </div>
+        <div class="p-7">
+          <h3 class="serif text-2xl">La Melera de Arriba</h3>
+          <p class="text-sm mt-1" style="color: var(--muted);">Antigua casa de labradores · Piedra, madera y forja</p>
+          <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">8</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Plazas</div></div>
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">4</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Dormitorios</div></div>
+            <div class="rounded-lg py-3" style="background: var(--brand-soft);"><div class="serif text-xl" style="color: var(--brand);">4</div><div class="text-[10px] uppercase tracking-wider mt-1" style="color: var(--muted);">Baños</div></div>
+          </div>
+          <ul class="mt-6 space-y-2 text-sm" style="color: var(--ink-soft);">
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Salón con chimenea, TV y equipo de música</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Cocina completa (lavavajillas, horno, menaje)</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Cada habitación con baño privado</li>
+            <li class="flex gap-2"><span style="color: var(--brand);">·</span>Espíritu tradicional restaurado con detalle</li>
+          </ul>
+          <div class="mt-7 flex gap-3">
+            <a href="#contacto" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Ver disponibilidad</a>
+            <a href="#tarifas" class="text-sm underline-offset-4 hover:underline self-center" style="color: var(--brand);">Tarifas →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DISPONIBILIDAD / CALENDARIO -->
+<section id="disponibilidad" class="py-20 md:py-24">
+  <div class="container-x max-w-5xl">
+    <div class="text-center mb-12">
+      <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">Disponibilidad en tiempo real</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">Mira qué fechas están libres.</h2>
+      <p class="mt-5 leading-relaxed max-w-xl mx-auto" style="color: var(--ink-soft);">Calendario sincronizado con todas las plataformas: si ves verde, está libre. Reserva directa, sin esperar respuesta.</p>
+    </div>
+    <div class="rounded-2xl border p-6 md:p-8" style="background: var(--paper); border-color: var(--line);">
+      <div class="flex items-center gap-2 mb-6 text-sm flex-wrap">
+        <button type="button" class="px-4 py-2 rounded-full font-medium" style="background: var(--brand); color:#fff;">La Melera de Abajo</button>
+        <button type="button" class="px-4 py-2 rounded-full font-medium border" style="background: var(--paper); color: var(--ink-soft); border-color: var(--line);">La Melera de Arriba</button>
+        <button type="button" class="px-4 py-2 rounded-full font-medium border" style="background: var(--paper); color: var(--ink-soft); border-color: var(--line);">Las dos</button>
+        <div class="ml-auto flex items-center gap-4 text-xs" style="color: var(--muted);">
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm" style="background: var(--brand-soft); border:1px solid var(--brand);"></span>Disponible</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm" style="background: #f1efe9;"></span>Reservado</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm" style="background: var(--terracotta);"></span>Tu selección</span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <div class="flex items-center justify-between mb-3"><button type="button" aria-label="Mes anterior" class="w-8 h-8 rounded-full flex items-center justify-center border" style="border-color: var(--line); color: var(--ink-soft);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></button><h3 class="serif text-lg">Diciembre 2026</h3><span class="w-8 h-8"></span></div>
+          <div class="grid grid-cols-7 text-center text-[10px] uppercase tracking-wider mb-2" style="color: var(--muted);">
+            <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+          </div>
+          <div class="grid grid-cols-7 gap-1.5 text-sm">
+            <span></span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">1</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">2</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">3</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">4</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">5</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">6</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">7</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">8</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">9</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">10</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">11</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">12</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">13</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">14</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">15</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">16</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">17</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">18</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">19</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">20</span><span class="aspect-square flex items-center justify-center rounded-md font-medium" style="background: var(--terracotta); color:#fff;">21</span><span class="aspect-square flex items-center justify-center" style="background: #b45b3a33; color: var(--terracotta);">22</span><span class="aspect-square flex items-center justify-center" style="background: #b45b3a33; color: var(--terracotta);">23</span><span class="aspect-square flex items-center justify-center" style="background: #b45b3a33; color: var(--terracotta);">24</span><span class="aspect-square flex items-center justify-center" style="background: #b45b3a33; color: var(--terracotta);">25</span><span class="aspect-square flex items-center justify-center" style="background: #b45b3a33; color: var(--terracotta);">26</span><span class="aspect-square flex items-center justify-center rounded-md font-medium" style="background: var(--terracotta); color:#fff;">27</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">28</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">29</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">30</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">31</span>
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center justify-between mb-3"><span class="w-8 h-8"></span><h3 class="serif text-lg">Enero 2027</h3><button type="button" aria-label="Mes siguiente" class="w-8 h-8 rounded-full flex items-center justify-center border" style="border-color: var(--line); color: var(--ink-soft);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></button></div>
+          <div class="grid grid-cols-7 text-center text-[10px] uppercase tracking-wider mb-2" style="color: var(--muted);">
+            <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+          </div>
+          <div class="grid grid-cols-7 gap-1.5 text-sm">
+            <span></span><span></span><span></span><span></span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">1</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">2</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">3</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">4</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">5</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">6</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">7</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">8</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">9</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: #f1efe9; color: var(--muted); text-decoration: line-through;">10</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">11</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">12</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">13</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">14</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">15</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">16</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">17</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">18</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">19</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">20</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">21</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">22</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">23</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">24</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">25</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">26</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">27</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">28</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">29</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">30</span><span class="aspect-square flex items-center justify-center rounded-md" style="background: var(--brand-soft); color: var(--brand);">31</span>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t flex flex-col md:flex-row items-center justify-between gap-4" style="border-color: var(--line);">
+        <div class="text-sm">
+          <span class="text-xs uppercase tracking-widest" style="color: var(--muted);">Tu selección</span>
+          <div class="serif text-xl mt-1">Lun 21 Dic — Dom 27 Dic 2026</div>
+          <div class="text-xs mt-1" style="color: var(--muted);">6 noches · La Melera de Abajo</div>
+        </div>
+        <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20reservar%20del%2021%20al%2027%20de%20diciembre%20-%20Casa%20Abajo" class="btn-primary px-7 py-3.5 rounded-full font-medium text-sm">Reservar estas fechas →</a>
+      </div>
+    </div>
+    <p class="text-center text-xs mt-4" style="color: var(--muted);">Sincronizado con Booking, Airbnb y reservas directas. Mantenemos tu sistema actual.</p>
+  </div>
+</section>
+
+<!-- POR QUÉ LA MELERA -->
+<section class="py-20 md:py-24 border-y" style="background: var(--paper); border-color: var(--line);">
+  <div class="container-x">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">Por qué elegirnos</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">Una escapada rural, hecha bien.</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div>
+        <div class="w-12 h-12 rounded-full flex items-center justify-center mb-4" style="background: var(--brand-soft);">
+          <svg class="w-6 h-6" style="color: var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3 class="serif text-xl">Privacidad real</h3>
+        <p class="text-sm mt-2 leading-relaxed" style="color: var(--ink-soft);">Las dos casas son independientes. Reservas tú, llegas tú. Nada de zonas comunes con desconocidos ni recepción.</p>
+      </div>
+      <div>
+        <div class="w-12 h-12 rounded-full flex items-center justify-center mb-4" style="background: var(--brand-soft);">
+          <svg class="w-6 h-6" style="color: var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+        </div>
+        <h3 class="serif text-xl">Wi-Fi para teletrabajar</h3>
+        <p class="text-sm mt-2 leading-relaxed" style="color: var(--ink-soft);">Conexión de calidad en toda la vivienda. Estancias largas con descuentos especiales: desconecta sin desconectar.</p>
+      </div>
+      <div>
+        <div class="w-12 h-12 rounded-full flex items-center justify-center mb-4" style="background: var(--brand-soft);">
+          <svg class="w-6 h-6" style="color: var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10c-1 0-3 1-3 3 0 1 .5 2 1 3 .5 1 1.5 1.5 2 3 .5 1.5 0 3 1 3s1.5-1 2-2c1-1 3-1 3-3 0-2-1-3-2-4l-1-1c-1-1-2-2-3-2z"/></svg>
+        </div>
+        <h3 class="serif text-xl">Mascotas bienvenidas</h3>
+        <p class="text-sm mt-2 leading-relaxed" style="color: var(--ink-soft);">Vienes con tu perro: tienes patio, jardín, monte y un entorno seguro para que disfrute igual que tú. Sin cargos sorpresa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LA SIERRA NORTE -->
+<section id="sierra" class="py-20 md:py-28">
+  <div class="container-x">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5">
+        <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">El entorno</div>
+        <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">A las puertas de los <em class="not-italic" style="color: var(--gold);">Pueblos Negros</em>.</h2>
+        <p class="mt-5 leading-relaxed" style="color: var(--ink-soft);">La Sierra Norte de Guadalajara guarda algunos de los rincones más auténticos de Castilla: arquitectura de pizarra, un hayedo único en la Península y un románico rural casi escondido. Todo a menos de hora y media de Madrid.</p>
+        <a href="#contacto" class="inline-block mt-8 btn-gold px-7 py-3.5 rounded-full font-medium text-sm">Pídenos las guías gratis</a>
+      </div>
+      <div class="lg:col-span-7 grid grid-cols-2 gap-5">
+        <div class="rounded-2xl overflow-hidden shadow-ink">
+          <img src="assets/gallery-19__Banner-Atienza-400x250.jpg" alt="Atienza, pueblo medieval" class="w-full aspect-[4/5] object-cover" />
+          <div class="p-4 rounded-b-2xl border border-t-0" style="background: var(--paper); border-color: var(--line);">
+            <h4 class="serif text-lg">Atienza</h4>
+            <p class="text-xs mt-1" style="color: var(--muted);">Uno de los pueblos más bellos de España.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-ink mt-10">
+          <img src="assets/gallery-03__Dise_C3_B1o-sin-t_C3_ADtulo.jpg" alt="Hayedo de Tejera Negra" class="w-full aspect-[4/5] object-cover" />
+          <div class="p-4 rounded-b-2xl border border-t-0" style="background: var(--paper); border-color: var(--line);">
+            <h4 class="serif text-lg">Hayedo de Tejera Negra</h4>
+            <p class="text-xs mt-1" style="color: var(--muted);">Patrimonio Mundial UNESCO.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-ink col-span-2">
+          <img src="assets/hero__Dise_C3_B1o-sin-t_C3_ADtulo-2.png" alt="Ruta por el Románico Rural" class="w-full aspect-[16/9] object-cover object-top" />
+          <div class="p-4 rounded-b-2xl border border-t-0" style="background: var(--paper); border-color: var(--line);">
+            <h4 class="serif text-lg">Románico Rural y Sierra de Pela</h4>
+            <p class="text-xs mt-1" style="color: var(--muted);">Rutas señalizadas a 15-30 min en coche.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPINIONES -->
+<section id="opiniones" class="py-20 md:py-24 border-y" style="background: var(--paper); border-color: var(--line);">
+  <div class="container-x">
+    <div class="text-center mb-14">
+      <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">Lo que dicen</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">4.9 ★ en Google · 188 voces.</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="rounded-2xl p-7 border" style="background: var(--bg); border-color: var(--line);">
+        <div class="stars text-lg mb-3">★★★★★</div>
+        <blockquote class="leading-relaxed" style="color: var(--ink-soft);">Una experiencia única. Las casas tienen todo el encanto rural pero con la comodidad que necesitas. Sus dueños son atentísimos y nos dieron mil consejos para descubrir la zona.</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <img src="assets/gallery-06__AOh14Gh76ZRHGYdzf6jiWF5b53Ann-UO9sikdPH8vPKdGA_s128-c0x00000000-cc-rp-mo-ba2" alt="" class="w-9 h-9 rounded-full object-cover" style="background: var(--brand-soft);" />
+          <div><div class="text-sm font-medium">Juan Pedro Martín</div><div class="text-xs" style="color: var(--muted);">Reseña en Google</div></div>
+        </figcaption>
+      </figure>
+      <figure class="rounded-2xl p-7 border" style="background: var(--bg); border-color: var(--line);">
+        <div class="stars text-lg mb-3">★★★★★</div>
+        <blockquote class="leading-relaxed" style="color: var(--ink-soft);">Casa preciosa, muy bien restaurada y con todos los detalles. Volveremos sin dudarlo, con amigos y con perros. La zona es una maravilla.</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <img src="assets/gallery-08__AOh14GgR3Nnw45J4i38JHZG8oySZ0MzY8bv99Dw5XRDGgg_s128-c0x00000000-cc-rp-mo" alt="" class="w-9 h-9 rounded-full object-cover" style="background: var(--brand-soft);" />
+          <div><div class="text-sm font-medium">Rafael Martínez</div><div class="text-xs" style="color: var(--muted);">Reseña en Google</div></div>
+        </figcaption>
+      </figure>
+      <figure class="rounded-2xl p-7 border" style="background: var(--bg); border-color: var(--line);">
+        <div class="stars text-lg mb-3">★★★★★</div>
+        <blockquote class="leading-relaxed" style="color: var(--ink-soft);">El Hayedo a 20 minutos, los Pueblos Negros a tiro de piedra y una casa que es un sueño para desconectar. Si vas con niños, todavía mejor.</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <img src="assets/gallery-04__AATXAJzTyY6ORggl7pGCQs-uJUOf6OCtTUMUzb2LgAcc_s128-c0x00000000-cc-rp-mo" alt="" class="w-9 h-9 rounded-full object-cover" style="background: var(--brand-soft);" />
+          <div><div class="text-sm font-medium">Elena García</div><div class="text-xs" style="color: var(--muted);">Reseña en Google</div></div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFAS -->
+<section id="tarifas" class="py-20 md:py-24">
+  <div class="container-x max-w-4xl">
+    <div class="text-center mb-12">
+      <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--terracotta);">Tarifas</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">Sin sorpresas. Reserva directa.</h2>
+      <p class="mt-5 leading-relaxed" style="color: var(--ink-soft);">Reservando con nosotros directamente, evitas comisiones de portales y siempre tienes el mejor precio garantizado. Estancias largas: precios especiales.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl p-7 border" style="background: var(--paper); border-color: var(--line);">
+        <div class="text-xs uppercase tracking-widest" style="color: var(--muted);">Estancia corta</div>
+        <h3 class="serif text-3xl mt-2">Fin de semana</h3>
+        <p class="text-sm mt-3 leading-relaxed" style="color: var(--ink-soft);">Viernes a domingo. Pregunta por la temporada y el número de plazas — te confirmamos al momento.</p>
+        <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20tarifa%20fin%20de%20semana" class="inline-block mt-5 btn-secondary px-5 py-2.5 rounded-full text-sm font-medium">Pedir presupuesto</a>
+      </div>
+      <div class="rounded-2xl p-7 border-2 relative" style="background: var(--brand-soft); border-color: var(--brand);">
+        <span class="absolute -top-3 left-7 badge" style="background: var(--terracotta); color:#fff; border-color: var(--terracotta);">Más popular</span>
+        <div class="text-xs uppercase tracking-widest" style="color: var(--muted);">Estancia larga</div>
+        <h3 class="serif text-3xl mt-2">Semana o más</h3>
+        <p class="text-sm mt-3 leading-relaxed" style="color: var(--ink-soft);">Descuentos progresivos. Ideal para teletrabajo y para descubrir la sierra con calma. Pregunta por la oferta del mes.</p>
+        <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20una%20estancia%20larga" class="inline-block mt-5 btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Hablar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-20 md:py-28" style="background: var(--ink); color: var(--bg);">
+  <div class="container-x">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <div class="text-xs uppercase tracking-[0.3em] font-medium" style="color: var(--gold);">Reserva y contacto</div>
+        <h2 class="serif text-4xl md:text-5xl mt-3 leading-tight">Cuéntanos cuándo<br/>quieres venir.</h2>
+        <p class="mt-5 leading-relaxed max-w-md" style="color: rgba(250,246,238,.8);">Lo más rápido: WhatsApp. Te respondemos en minutos con disponibilidad y tarifa según tus fechas y plazas.</p>
+        <div class="mt-8 space-y-4 text-sm">
+          <a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20la%20disponibilidad" class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full flex items-center justify-center" style="background:#25D366;"><svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1s0-.4.1-.6.3-.4.5-.6.2-.3.3-.5.1-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5s-.4 0-.6 0-.5.1-.8.4c-.3.3-1 1-1 2.4s1 2.8 1.1 3 2 3.1 5 4.4c.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2"/></svg></span>
+            <div><div class="font-medium">686 500 789</div><div class="text-xs" style="color: rgba(250,246,238,.6);">WhatsApp · respuesta inmediata</div></div>
+          </a>
+          <a href="tel:+34609672952" class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full flex items-center justify-center" style="background: var(--gold);"><svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><div class="font-medium">609 672 952</div><div class="text-xs" style="color: rgba(250,246,238,.6);">Teléfono · llámanos cuando quieras</div></div>
+          </a>
+          <a href="mailto:crlamelera@gmail.com" class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full flex items-center justify-center" style="background: var(--terracotta);"><svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span>
+            <div><div class="font-medium">crlamelera@gmail.com</div><div class="text-xs" style="color: rgba(250,246,238,.6);">Correo · si prefieres escribir</div></div>
+          </a>
+        </div>
+      </div>
+      <div>
+        <form class="rounded-2xl p-7 space-y-4" style="background: var(--bg); color: var(--ink);">
+          <h3 class="serif text-2xl">Disponibilidad rápida</h3>
+          <div class="grid grid-cols-2 gap-3">
+            <label class="block">
+              <span class="text-xs uppercase tracking-wider" style="color: var(--muted);">Llegada</span>
+              <input type="date" class="mt-1 w-full rounded-lg p-2.5 bg-white border" style="border-color: var(--line);" />
+            </label>
+            <label class="block">
+              <span class="text-xs uppercase tracking-wider" style="color: var(--muted);">Salida</span>
+              <input type="date" class="mt-1 w-full rounded-lg p-2.5 bg-white border" style="border-color: var(--line);" />
+            </label>
+          </div>
+          <label class="block">
+            <span class="text-xs uppercase tracking-wider" style="color: var(--muted);">Plazas</span>
+            <select class="mt-1 w-full rounded-lg p-2.5 bg-white border" style="border-color: var(--line);">
+              <option>2 personas</option><option>3-4 personas</option><option>5-8 personas (Casa Arriba)</option><option>9-12 personas (Casa Abajo)</option><option>Las dos casas</option>
+            </select>
+          </label>
+          <label class="block">
+            <span class="text-xs uppercase tracking-wider" style="color: var(--muted);">Mensaje (opcional)</span>
+            <textarea rows="3" class="mt-1 w-full rounded-lg p-2.5 bg-white border" style="border-color: var(--line);" placeholder="¿Mascotas? ¿Largas estancias? Cuéntanos."></textarea>
+          </label>
+          <button type="button" class="btn-primary w-full px-6 py-3 rounded-full font-medium">Consultar disponibilidad</button>
+          <p class="text-xs text-center" style="color: var(--muted);">Te respondemos por WhatsApp o el medio que prefieras.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: var(--ink); color: rgba(250,246,238,.7); border-top: 1px solid rgba(255,255,255,.1);">
+  <div class="container-x py-10 grid md:grid-cols-3 gap-8 items-start">
+    <div>
+      <div class="serif text-2xl" style="color: var(--bg);">La Melera</div>
+      <p class="text-sm mt-2 leading-relaxed">Casa Rural en Gascueña de Bornova, Sierra Norte de Guadalajara.</p>
+    </div>
+    <div class="text-sm">
+      <div class="text-xs uppercase tracking-widest" style="color: var(--gold);">Visítanos</div>
+      <p class="mt-2 leading-relaxed">C. Mayor, 10<br/>19243 Gascueña de Bornova<br/>Guadalajara, España</p>
+    </div>
+    <div class="text-sm">
+      <div class="text-xs uppercase tracking-widest" style="color: var(--gold);">Síguenos</div>
+      <div class="mt-3 flex gap-3">
+        <a href="https://www.facebook.com/lameleracasarural/" aria-label="Facebook" class="w-9 h-9 rounded-full flex items-center justify-center" style="border:1px solid rgba(255,255,255,.15);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88V14.9H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.25 0-1.64.77-1.64 1.57V12h2.79l-.45 2.9h-2.34v6.98A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="https://www.instagram.com/melera.rural/" aria-label="Instagram" class="w-9 h-9 rounded-full flex items-center justify-center" style="border:1px solid rgba(255,255,255,.15);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div style="border-top: 1px solid rgba(255,255,255,.1);">
+    <div class="container-x py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs" style="color: rgba(250,246,238,.5);">
+      <span>© La Melera · Casa Rural en la Sierra Norte de Guadalajara</span>
+      <span>Diseñado por Nulix</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FAB -->
+<a href="https://wa.me/34686500789?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20la%20disponibilidad" class="wa-fab" aria-label="WhatsApp">
+  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1s0-.4.1-.6.3-.4.5-.6.2-.3.3-.5.1-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5s-.4 0-.6 0-.5.1-.8.4c-.3.3-1 1-1 2.4s1 2.8 1.1 3 2 3.1 5 4.4c.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2"/></svg>
+</a>
+
+</body>
+</html>
